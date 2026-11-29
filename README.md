@@ -87,7 +87,7 @@ flowchart TD
   X --> F["Paribar draws the<br/>tree and circles"]
 ```
 
-![A hand-drawn family tree in blue pen with the sample family's made-up names](docs/images/paper-drawing.jpg)
+![A hand-drawn family tree in blue pen: couples joined by double lines, children underneath, and a note about friends who are like family. All names are made up.](docs/images/paper-drawing.jpg)
 
 - We drew the family out on paper and snapped a photo, then put a phone in the middle of the room and just talked.
 - An AI read the drawing and the conversation and turned them into data. I imported that, and Paribar built the tree and the circles. The AI only saves the typing; you can always add people by hand.
